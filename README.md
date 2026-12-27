@@ -15,8 +15,8 @@ tests/           tests; se ejecutan con run_tests.py
 ## 1. Preparación
 
 ```bash
-git clone https://github.com/JavierNIS/Taller-GitHub.git
-cd calculadora
+git clone https://github.com/JavierNIS/Taller-Github-2026.git
+cd Taller-Github-2026
 
 # Ejecuta los tests (según tu sistema: python, python3 o py)
 python run_tests.py
