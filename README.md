@@ -67,7 +67,7 @@ Formato [Conventional Commits](https://www.conventionalcommits.org/es/): `<tipo>
 ```bash
 # 1. Pulsa "Fork" en GitHub para tener tu copia del repo
 # 2. Añádela como remoto y sube tu rama:
-git remote add mifork https://github.com/<TU-USUARIO>/calculadora.git
+git remote add mifork https://github.com/<TU-USUARIO>/Taller-Github-2026.git
 git push mifork <tu-rama>
 # 3. En GitHub, "Compare & pull request". En la descripción escribe: Closes #<nº-issue>
 ```
